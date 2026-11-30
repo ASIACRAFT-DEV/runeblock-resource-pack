@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "runeblock:item/skin_weapon/brassheart/archer_pulling_1"
+  }
+}

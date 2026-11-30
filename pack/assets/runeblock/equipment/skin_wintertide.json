@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:skin_wintertide"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:skin_wintertide"
+      }
+    ]
+  }
+}

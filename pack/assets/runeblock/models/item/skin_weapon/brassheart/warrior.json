@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "runeblock:item/skin_weapon/brassheart/warrior"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:skin_brassheart"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:skin_brassheart"
+      }
+    ]
+  }
+}
