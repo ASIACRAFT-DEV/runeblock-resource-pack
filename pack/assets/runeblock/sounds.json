@@ -142,5 +142,37 @@
         "stream": true
       }
     ]
+  },
+  "music.tutorial_island": {
+    "sounds": [
+      {
+        "name": "runeblock:music/tutorial_island",
+        "stream": true
+      }
+    ]
+  },
+  "music.combat_early": {
+    "sounds": [
+      {
+        "name": "runeblock:music/combat_early",
+        "stream": true
+      }
+    ]
+  },
+  "music.combat_mid": {
+    "sounds": [
+      {
+        "name": "runeblock:music/combat_mid",
+        "stream": true
+      }
+    ]
+  },
+  "music.combat_end": {
+    "sounds": [
+      {
+        "name": "runeblock:music/combat_end",
+        "stream": true
+      }
+    ]
   }
 }
