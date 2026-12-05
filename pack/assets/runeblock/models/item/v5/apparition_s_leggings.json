@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "runeblock:item/v5/armour_sets/arcane_apparition/apparition_s_leggings"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "runeblock:item/v5/armour/legendary/crown_of_ruin"
+  }
+}

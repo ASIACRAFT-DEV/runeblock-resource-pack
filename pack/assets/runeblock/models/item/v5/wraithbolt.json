@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/crossbow",
+  "textures": {
+    "layer0": "runeblock:item/v5/weapons/archer/phantom_shot"
+  }
+}

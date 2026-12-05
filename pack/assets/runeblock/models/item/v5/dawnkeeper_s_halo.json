@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "runeblock:item/v5/armour_sets/dawn_s_vigil/dawnkeeper_s_halo"
+  }
+}

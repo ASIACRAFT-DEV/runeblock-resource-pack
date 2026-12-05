@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "runeblock:item/v5/armour_sets/tinker_s_rags/tinker_s_trousers"
+  }
+}

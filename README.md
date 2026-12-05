@@ -126,3 +126,13 @@ files; re-run it when the world changes enough to matter, then release a new pac
   spider is invisible (1.21.11 `EyesFeatureRenderer` has no invisibility check), so BetterModel mobs on a SPIDER base (Nest Crawler
   `RB_Q09_Nestling`, Broodmother) showed vanilla eyes in front of the model (Ett, 11:21 UTC Nov 14). Side effect: plain vanilla spiders
   and cave spiders have no red eyes. kuwusaki yes (ballot 1571143081800114370).
+
+## Gear v5 held-item models (branch v5-item-models, not released)
+Flat item models for the ArcaneSouls gear v5 catalogue, from the Nov 19 icon art (`MMO/docs/screenshots/gear-v4-icons-2026-11-19`, 32x32).
+`python3 -I tools/v5_item_models.py <arcane-souls>/src/main/resources/gear-v5.yml <icons root> pack/assets/runeblock` writes, for every
+gear-v5.yml item with an `icon:` line: `textures/item/v5/<icon path>.png`, `models/item/v5/<id>.json` (weapons `item/handheld`, bows
+`item/bow`, crossbows `item/crossbow`, armour + accessories `item/generated`) and `items/v5/<id>.json` (= item_model `runeblock:v5/<id>`).
+- 285 of 323 items; the 36 dungeon items and `dreadwood_repeater` / `hallowhook` have no icon and keep the vanilla material look.
+- Bows and crossbows are one flat sprite: no pull / charged states yet (a loaded crossbow looks unloaded).
+- The inventory / hand look only: worn armour still draws the vanilla leather / chain / iron / diamond / netherite layer.
+- Inert until ArcaneSouls sets the item_model on v5 items (planned switch gear-v5.yml `item-models: true`).
