@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:v5_dawn_s_vigil"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:v5_dawn_s_vigil"
+      }
+    ]
+  }
+}

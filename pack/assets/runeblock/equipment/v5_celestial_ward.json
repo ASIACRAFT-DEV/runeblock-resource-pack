@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:v5_celestial_ward"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:v5_celestial_ward"
+      }
+    ]
+  }
+}

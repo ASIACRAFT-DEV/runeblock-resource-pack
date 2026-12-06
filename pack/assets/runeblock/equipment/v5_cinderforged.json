@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:v5_cinderforged"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:v5_cinderforged"
+      }
+    ]
+  }
+}

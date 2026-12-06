@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:v5_voidwatcher"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:v5_voidwatcher"
+      }
+    ]
+  }
+}

@@ -145,5 +145,8 @@ gear-v5.yml item with an `icon:` line: `textures/item/v5/<icon path>.png`, `mode
   own geometry per look, depth-baked layers, 3D helmet) writes `equipment/v5_<look>.json`, `textures/entity/equipment/humanoid[_leggings]/v5_<look>.png`,
   `models/item/v5look/<look>_helmet.json` (+ texture); `tools/v5_item_models.py` gives a listed helmet a `head` case → that 3D helmet.
   Looks: Ironbound (Common, kettle hat, strapped iron), Dragonbone (Epic, horned skull mask, bone + crimson + amber).
+- v0.8.32: all 34 families (`FAMILIES` table in v5_armour_looks.py: body plate / leather / robe + helmet greathelm / hood / crown /
+  mask / hat / coif / wrap + options, colours from the icons; the 4 dungeon sets have no icon art, colours by hand). The humanoid
+  layer now also carries the head (baked from the helmet bone) for helmets without art (ArcaneSouls 0.117.1 gives them the layer).
   Order: v5_armour_looks.py → v5_item_models.py (gear-v5.yml with `armour-looks:`; it empties the v5 folders) → v5_grimoire_books.py (v0.8.30, rewrites the 6 grimoire held models + held_book textures).
 - Inert until ArcaneSouls sets the item_model on v5 items (planned switch gear-v5.yml `item-models: true`).

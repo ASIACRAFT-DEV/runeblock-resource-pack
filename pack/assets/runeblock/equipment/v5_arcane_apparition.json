@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "runeblock:v5_arcane_apparition"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "runeblock:v5_arcane_apparition"
+      }
+    ]
+  }
+}
