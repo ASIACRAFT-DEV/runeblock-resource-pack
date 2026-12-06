@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/mage/reality_s_end"
+  },
+  "parent": "minecraft:item/generated"
+}

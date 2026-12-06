@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/priest/divine_retribution"
+  },
+  "parent": "minecraft:item/handheld",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0,
+        4.9,
+        0.5
+      ],
+      "scale": [
+        1.232,
+        1.232,
+        1.232
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0,
+        4.9,
+        0.5
+      ],
+      "scale": [
+        1.232,
+        1.232,
+        1.232
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.92,
+        1.13
+      ],
+      "scale": [
+        0.986,
+        0.986,
+        0.986
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.92,
+        1.13
+      ],
+      "scale": [
+        0.986,
+        0.986,
+        0.986
+      ]
+    }
+  }
+}

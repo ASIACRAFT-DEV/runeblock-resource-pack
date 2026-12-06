@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/archer/the_unerring"
+  },
+  "parent": "minecraft:item/crossbow"
+}

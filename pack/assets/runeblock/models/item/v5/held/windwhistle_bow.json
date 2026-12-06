@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/archer/ashwood_bow"
+  },
+  "parent": "minecraft:item/bow"
+}

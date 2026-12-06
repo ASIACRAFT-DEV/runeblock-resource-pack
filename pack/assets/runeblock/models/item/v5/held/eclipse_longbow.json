@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/archer/eclipse_longbow"
+  },
+  "parent": "minecraft:item/bow"
+}

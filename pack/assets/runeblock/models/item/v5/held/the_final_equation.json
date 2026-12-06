@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/mage/the_final_equation"
+  },
+  "parent": "minecraft:item/generated"
+}

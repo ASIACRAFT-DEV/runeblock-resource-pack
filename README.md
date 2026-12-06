@@ -135,4 +135,10 @@ gear-v5.yml item with an `icon:` line: `textures/item/v5/<icon path>.png`, `mode
 - 285 of 323 items; the 36 dungeon items and `dreadwood_repeater` / `hallowhook` have no icon and keep the vanilla material look.
 - Bows and crossbows are one flat sprite: no pull / charged states yet (a loaded crossbow looks unloaded).
 - The inventory / hand look only: worn armour still draws the vanilla leather / chain / iron / diamond / netherite layer.
+- v0.8.29 (kuwusaki 2026-12-06 "the weapons look bad"): every weapon has a second, **held** model. `items/v5/<id>.json` selects on
+  `minecraft:display_context`: gui / ground / fixed / on_shelf = the icon as drawn; in hand = `models/item/v5/held/<id>.json` with
+  `textures/item/v5/held/<icon path>` = the icon without detached pixel groups (sparkles, lightning marks, loose leaves: in hand every
+  pixel is a cube, so they floated beside the weapon; 324 groups on 118 weapons) and hand transforms scaled per weapon type
+  (`HELD_SCALE`: halberd 1.45, greatsword 1.4, staff/hammer 1.3 … dagger/kris 0.85 x vanilla handheld). Grimoires use `item/generated`
+  (held upright like a book). Bows / crossbows keep their vanilla parent. Scales are first guesses: tune with a real client.
 - Inert until ArcaneSouls sets the item_model on v5 items (planned switch gear-v5.yml `item-models: true`).

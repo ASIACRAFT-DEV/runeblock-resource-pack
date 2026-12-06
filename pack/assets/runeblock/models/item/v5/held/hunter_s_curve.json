@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "runeblock:item/v5/held/weapons/archer/hunter_s_curve"
+  },
+  "parent": "minecraft:item/bow"
+}
