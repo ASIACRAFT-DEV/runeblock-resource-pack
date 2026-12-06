@@ -141,9 +141,9 @@ gear-v5.yml item with an `icon:` line: `textures/item/v5/<icon path>.png`, `mode
   pixel is a cube, so they floated beside the weapon; 324 groups on 118 weapons) and hand transforms scaled per weapon type
   (`HELD_SCALE`: halberd 1.45, greatsword 1.4, staff/hammer 1.3 … dagger/kris 0.85 x vanilla handheld). Grimoires use `item/generated`
   (held upright like a book). Bows / crossbows keep their vanilla parent. Scales are first guesses: tune with a real client.
-- v0.8.30 worn armour looks (pilot, ArcaneSouls 0.117.0 gear-v5.yml `armour-looks:`): `tools/v5_armour_looks.py` (Dread v3 method:
+- v0.8.31 worn armour looks (pilot, ArcaneSouls 0.117.0 gear-v5.yml `armour-looks:`): `tools/v5_armour_looks.py` (Dread v3 method:
   own geometry per look, depth-baked layers, 3D helmet) writes `equipment/v5_<look>.json`, `textures/entity/equipment/humanoid[_leggings]/v5_<look>.png`,
   `models/item/v5look/<look>_helmet.json` (+ texture); `tools/v5_item_models.py` gives a listed helmet a `head` case → that 3D helmet.
   Looks: Ironbound (Common, kettle hat, strapped iron), Dragonbone (Epic, horned skull mask, bone + crimson + amber).
-  Order: run v5_armour_looks.py, then v5_item_models.py with the gear-v5.yml that has `armour-looks:`.
+  Order: v5_armour_looks.py → v5_item_models.py (gear-v5.yml with `armour-looks:`; it empties the v5 folders) → v5_grimoire_books.py (v0.8.30, rewrites the 6 grimoire held models + held_book textures).
 - Inert until ArcaneSouls sets the item_model on v5 items (planned switch gear-v5.yml `item-models: true`).
