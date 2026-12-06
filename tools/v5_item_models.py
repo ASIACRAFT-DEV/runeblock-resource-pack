@@ -22,6 +22,9 @@ display context: inventory / ground / item frame / shelf = the icon as drawn; in
 weapon) with per-type hand transforms (HELD_SCALE: a greatsword or halberd is bigger than a dagger; grimoires are
 held upright like a book instead of diagonally like a sword).
 
+v3 (0.117.0 armour looks): a helmet listed in gear-v5.yml `armour-looks:` gets an item definition whose `head` case is the
+look's 3D helmet (models/item/v5look/<look>_helmet.json, written by tools/v5_armour_looks.py; run that first).
+
 Inert until ArcaneSouls sets item_model runeblock:v5/<id> on v5 items (gear-v5.yml `item-models: true`), so this can
 ride in any pack release before that switch is flipped.
 """
@@ -134,7 +137,15 @@ def main(argv):
     if len(args) != 3:
         sys.exit(__doc__)
     yml, icons, root = args
-    items = (yaml.safe_load(open(yml, encoding='utf-8')) or {}).get('items') or {}
+    doc = yaml.safe_load(open(yml, encoding='utf-8')) or {}
+    items = doc.get('items') or {}
+    helm_look = {}   # 0.117.0: helmet id -> look
+    for lk, ids in (doc.get('armour-looks') or {}).items():
+        for i in ids or []:
+            if (items.get(i) or {}).get('slot') == 'helm':
+                helm_look[i] = lk
+                if not os.path.isfile(os.path.join(root, 'models/item/v5look', lk + '_helmet.json')):
+                    sys.exit(f'{i}: no models/item/v5look/{lk}_helmet.json: run tools/v5_armour_looks.py first')
 
     tex_dir = os.path.join(root, 'textures/item/v5')
     mod_dir = os.path.join(root, 'models/item/v5')
@@ -187,6 +198,11 @@ def main(argv):
                 'cases': [{'when': ['gui', 'ground', 'fixed', 'on_shelf'], 'model': icon_model}],
                 'fallback': {'type': 'minecraft:model', 'model': 'runeblock:item/v5/held/' + iid}}})
             weapons += 1
+        elif iid in helm_look:   # worn: the look's 3D helmet; anywhere else the icon
+            dump(os.path.join(itm_dir, iid + '.json'), {'model': {
+                'type': 'minecraft:select', 'property': 'minecraft:display_context',
+                'cases': [{'when': ['head'], 'model': {'type': 'minecraft:model', 'model': f'runeblock:item/v5look/{helm_look[iid]}_helmet'}}],
+                'fallback': icon_model}})
         else:
             dump(os.path.join(itm_dir, iid + '.json'), {'model': icon_model})
         done.append(iid)
