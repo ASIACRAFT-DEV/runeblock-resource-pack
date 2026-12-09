@@ -11,6 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # 2026-12-09: lossless shrink before zipping (exact-palette / recompressed PNGs that decode to the same pixels,
+      # whitespace-free JSON that parses to the same data): tools/optimize_pack.py. Pillow pinned so the same content keeps
+      # giving the same SHA-1.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Optimize pack (lossless)
+        run: |
+          pip install --quiet 'pillow==12.0.0'
+          python3 -I tools/optimize_pack.py pack
       - name: Build zip
         run: |
           cd pack

@@ -11,6 +11,7 @@ Resource pack for the RuneBlock MMO server (Minecraft **1.21.11**, resource pack
 2. The `release` workflow zips `pack/` and publishes a GitHub release whose notes give the **URL** and **SHA-1**.
 3. Point the server at that URL + SHA-1, then confirm in game that the pack downloads.
 
+The workflow runs `tools/optimize_pack.py pack` (lossless: exact-palette / recompressed PNGs that decode to the same pixels, whitespace-free JSON that parses to the same data; Pillow pinned) right before zipping, so the repo keeps the generators' readable files (2026-12-09: 52.6 MB -> 34.9 MB with the 22.05 kHz music).
 Releases are immutable: never replace a released zip in place. Players' clients cache by SHA-1, so ship a new tag instead.
 
 ## Gear models (v0.4.0)
@@ -116,7 +117,7 @@ files; re-run it when the world changes enough to matter, then release a new pac
 
 ## Background music (v0.8.11, RuneBlockMusic 0.1.0)
 - `assets/runeblock/sounds/music/<id>.ogg` = 18 original looping tracks (7 towns, 3 wilds tiers, 5 world bosses, Temple / Guardian /
-  dungeon boss), written by `MMO/tools/music/compose.py` (numpy synth, Vorbis q0, 11 MB). `assets/runeblock/sounds.json` = one event
+  dungeon boss), written by `MMO/tools/music/compose.py` (numpy synth, Vorbis q0; 22.05 kHz since 2026-12-09 = 8.3 MB for 22 tracks, was 44.1 kHz / 12 MB; `--rate 44100` for the old files). `assets/runeblock/sounds.json` = one event
   `runeblock:music.<id>` per track, `stream: true`. The server plugin RuneBlockMusic picks the track and restarts it.
 - `assets/minecraft/sounds.json` mutes the vanilla game music (29 `music.*` events, `replace: true` with no sounds); menu and credits
   music stay. New Minecraft versions may add `music.overworld.*` events: add them there.
