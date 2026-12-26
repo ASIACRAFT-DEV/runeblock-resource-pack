@@ -158,5 +158,13 @@
         "stream": true
       }
     ]
+  },
+  "music.main_theme": {
+    "sounds": [
+      {
+        "name": "runeblock:music/main_theme",
+        "stream": true
+      }
+    ]
   }
 }
