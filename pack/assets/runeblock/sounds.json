@@ -1,8 +1,64 @@
 {
-  "music.town_cyrandel": {
+  "music.area_cyrandel": {
     "sounds": [
       {
-        "name": "runeblock:music/town_cyrandel",
+        "name": "runeblock:music/area_cyrandel",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_briar_glen": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_briar_glen",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_elderwood": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_elderwood",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_dusthaven": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_dusthaven",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_frostfall": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_frostfall",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_havenport": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_havenport",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_verdant_oasis": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_verdant_oasis",
+        "stream": true
+      }
+    ]
+  },
+  "music.area_stonehelm": {
+    "sounds": [
+      {
+        "name": "runeblock:music/area_stonehelm",
         "stream": true
       }
     ]
@@ -11,78 +67,6 @@
     "sounds": [
       {
         "name": "runeblock:music/boss_azkharoth_echo",
-        "stream": true
-      }
-    ]
-  },
-  "music.town_rural_village": {
-    "sounds": [
-      {
-        "name": "runeblock:music/town_rural_village",
-        "stream": true
-      }
-    ]
-  },
-  "music.town_ski_resort": {
-    "sounds": [
-      {
-        "name": "runeblock:music/town_ski_resort",
-        "stream": true
-      }
-    ]
-  },
-  "music.town_tent_ville": {
-    "sounds": [
-      {
-        "name": "runeblock:music/town_tent_ville",
-        "stream": true
-      }
-    ]
-  },
-  "music.town_port_city": {
-    "sounds": [
-      {
-        "name": "runeblock:music/town_port_city",
-        "stream": true
-      }
-    ]
-  },
-  "music.town_desert_oasis": {
-    "sounds": [
-      {
-        "name": "runeblock:music/town_desert_oasis",
-        "stream": true
-      }
-    ]
-  },
-  "music.town_mountain_village": {
-    "sounds": [
-      {
-        "name": "runeblock:music/town_mountain_village",
-        "stream": true
-      }
-    ]
-  },
-  "music.wilds_early": {
-    "sounds": [
-      {
-        "name": "runeblock:music/wilds_early",
-        "stream": true
-      }
-    ]
-  },
-  "music.wilds_mid": {
-    "sounds": [
-      {
-        "name": "runeblock:music/wilds_mid",
-        "stream": true
-      }
-    ]
-  },
-  "music.wilds_end": {
-    "sounds": [
-      {
-        "name": "runeblock:music/wilds_end",
         "stream": true
       }
     ]
