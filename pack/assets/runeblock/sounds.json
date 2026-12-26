@@ -166,5 +166,69 @@
         "stream": true
       }
     ]
+  },
+  "music.wilds_cyrandel": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_cyrandel",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_briar_glen": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_briar_glen",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_elderwood": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_elderwood",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_dusthaven": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_dusthaven",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_frostfall": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_frostfall",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_havenport": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_havenport",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_verdant_oasis": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_verdant_oasis",
+        "stream": true
+      }
+    ]
+  },
+  "music.wilds_stonehelm": {
+    "sounds": [
+      {
+        "name": "runeblock:music/wilds_stonehelm",
+        "stream": true
+      }
+    ]
   }
 }
