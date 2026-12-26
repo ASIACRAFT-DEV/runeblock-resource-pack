@@ -1,21 +1,6 @@
 {
   "model": {
-    "type": "minecraft:select",
-    "property": "minecraft:display_context",
-    "cases": [
-      {
-        "when": [
-          "head"
-        ],
-        "model": {
-          "type": "minecraft:model",
-          "model": "runeblock:item/v5look/dread_helmet"
-        }
-      }
-    ],
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "runeblock:item/v5/dread_visage"
-    }
+    "type": "minecraft:model",
+    "model": "runeblock:item/v5look/dread_helmet"
   }
 }

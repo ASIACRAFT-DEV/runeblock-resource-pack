@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "runeblock:item/v5/stormguard"
+    "model": "runeblock:item/v5a/storm_chest"
   }
 }

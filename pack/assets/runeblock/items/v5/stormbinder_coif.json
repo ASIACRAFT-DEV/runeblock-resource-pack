@@ -1,21 +1,6 @@
 {
   "model": {
-    "type": "minecraft:select",
-    "property": "minecraft:display_context",
-    "cases": [
-      {
-        "when": [
-          "head"
-        ],
-        "model": {
-          "type": "minecraft:model",
-          "model": "runeblock:item/v5look/stormbinder_pact_helmet"
-        }
-      }
-    ],
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "runeblock:item/v5/stormbinder_coif"
-    }
+    "type": "minecraft:model",
+    "model": "runeblock:item/v5look/stormbinder_pact_helmet"
   }
 }

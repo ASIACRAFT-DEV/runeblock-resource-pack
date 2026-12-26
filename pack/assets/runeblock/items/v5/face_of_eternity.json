@@ -1,21 +1,6 @@
 {
   "model": {
-    "type": "minecraft:select",
-    "property": "minecraft:display_context",
-    "cases": [
-      {
-        "when": [
-          "head"
-        ],
-        "model": {
-          "type": "minecraft:model",
-          "model": "runeblock:item/v5look/eternity_helmet"
-        }
-      }
-    ],
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "runeblock:item/v5/face_of_eternity"
-    }
+    "type": "minecraft:model",
+    "model": "runeblock:item/v5look/eternity_helmet"
   }
 }

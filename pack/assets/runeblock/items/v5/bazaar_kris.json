@@ -1,24 +1,6 @@
 {
   "model": {
-    "type": "minecraft:select",
-    "property": "minecraft:display_context",
-    "cases": [
-      {
-        "when": [
-          "gui",
-          "ground",
-          "fixed",
-          "on_shelf"
-        ],
-        "model": {
-          "type": "minecraft:model",
-          "model": "runeblock:item/v5/bazaar_kris"
-        }
-      }
-    ],
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "runeblock:item/v5/held/bazaar_kris"
-    }
+    "type": "minecraft:model",
+    "model": "runeblock:item/v5w/bazaar_kris"
   }
 }
