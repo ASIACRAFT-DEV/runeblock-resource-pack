@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/smelter_s_kris"
-  }
+  },
+  "hand_animation_on_swap": false
 }

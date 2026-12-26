@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/soul_sanctuary"
-  }
+  },
+  "hand_animation_on_swap": false
 }

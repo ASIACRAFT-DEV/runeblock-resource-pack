@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/hallowhook"
-  }
+  },
+  "hand_animation_on_swap": false
 }

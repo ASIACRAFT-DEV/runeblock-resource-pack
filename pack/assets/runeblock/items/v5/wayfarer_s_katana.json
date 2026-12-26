@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/wayfarer_s_katana"
-  }
+  },
+  "hand_animation_on_swap": false
 }

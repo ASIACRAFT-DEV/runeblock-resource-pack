@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/grace_beyond_death"
-  }
+  },
+  "hand_animation_on_swap": false
 }

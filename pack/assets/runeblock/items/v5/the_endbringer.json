@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/the_endbringer"
-  }
+  },
+  "hand_animation_on_swap": false
 }

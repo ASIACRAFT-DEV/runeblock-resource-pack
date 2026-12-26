@@ -2,5 +2,6 @@
   "model": {
     "type": "minecraft:model",
     "model": "runeblock:item/v5w/heaven_s_verdict"
-  }
+  },
+  "hand_animation_on_swap": false
 }
