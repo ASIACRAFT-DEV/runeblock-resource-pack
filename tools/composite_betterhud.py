@@ -31,7 +31,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PACK = os.path.normpath(os.path.join(HERE, '..'))
-BH = os.path.join(PACK, 'betterhud')
+BH = os.environ.get('BH') or os.path.join(PACK, 'betterhud')   # BH=<plugins/BetterHud of a server> checks that tree instead
 ART = os.path.join(PACK, 'art', 'mockup-hud')
 G = 3   # GUI scale of the base shot
 
@@ -39,7 +39,7 @@ spec = importlib.util.spec_from_file_location('cm', os.path.join(HERE, 'composit
 cm = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cm)
 
-HUDS = [('runeblock_m1', 'rb_m1'), ('runeblock_m2', 'rb_m2'), ('runeblock_m3', 'rb_m3'), ('runeblock_m4', 'rb_m4')]   # draw order
+HUDS = [('runeblock_m1', 'rb_m1'), ('runeblock_m2', 'rb_m2'), ('runeblock_m3', 'rb_m3'), ('runeblock_m4', 'rb_m4'), ('runeblock_m5', 'rb_m5')]   # draw order
 
 
 class Source:
@@ -218,6 +218,25 @@ def slot_state(st, n_icons, order):
             ph['papi:arcane_track_line_%d' % (i + 1)] = text
             ph['papi:arcane_track_line_%d_style' % (i + 1)] = str(style)
             out['rb_m3_box_%d' % (i + 1)] = box / 2
+    # M3 goal line (ArcaneSouls 0.124.18): its lines start on the row of the panel's last text line
+    goal = [''] * 6
+    if tr and st.get('goal'):
+        for i, ln in enumerate(st['goal']):
+            goal[len(tr['lines']) - 1 + i] = ln
+    for i in range(6):
+        ph['papi:arcane_goal_%d' % (i + 1)] = goal[i]
+        ph['papi:arcane_goal_%d_on' % (i + 1)] = 'true' if goal[i] else 'false'
+    # M5 buff timers: {'g': [(icon, text, 1|2)], 'b': [...]}
+    bf = st.get('buffs')
+    ph['papi:arcane_buffs'] = '1' if bf else '0'
+    if bf:
+        bi = [ln.strip() for ln in open(os.path.join(PACK, 'betterhud', 'buff_icons.txt')) if ln.strip() and not ln.startswith('#')]
+        for r in 'gb':
+            for i in range(6):
+                ic, t, s_ = bf.get(r, [])[i] if i < len(bf.get(r, [])) else (None, '', 0)
+                out['rb_m5_%s%d' % (r, i + 1)] = (bi.index(ic) + 1) / len(bi) if ic else 0
+                ph['papi:arcane_buff_%s%d_t' % (r, i + 1)] = t
+                ph['papi:arcane_buff_%s%d_s' % (r, i + 1)] = str(s_)
     # M4 compass: heading in degrees, marker frame (0 none, 1-177, 178/179 off), distance text (ArcaneSouls 0.47.0)
     cps = st.get('compass')
     if cps:
@@ -254,7 +273,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--build', required=True)
     ap.add_argument('--out', required=True)
-    ap.add_argument('--set', default='all', choices=['m1', 'm2', 'm3', 'm4', 'all'])
+    ap.add_argument('--set', default='all', choices=['m1', 'm2', 'm3', 'm4', 'm5', 'all'])
     ap.add_argument('--shot', default=cm.DEF_SHOT)
     ap.add_argument('--client-jar', default=cm.DEF_JAR)
     a = ap.parse_args()
@@ -263,7 +282,7 @@ def main():
     problems = []
     huds = [Hud(src, h, l, problems) for h, l in HUDS if load_yaml('layouts', h + '.yml')]
     ref = json.load(open(os.path.join(ART, 'layout.json')))
-    order = [ln.strip() for ln in open(os.path.join(BH, 'skill_icons.txt')) if ln.strip() and not ln.startswith('#')]
+    order = [ln.strip() for ln in open(os.path.join(PACK, 'betterhud', 'skill_icons.txt')) if ln.strip() and not ln.startswith('#')]
 
     font = cm.Font(a.client_jar)
     with zipfile.ZipFile(a.client_jar) as z:
@@ -293,6 +312,8 @@ def main():
             put(font.items[item], -91 + 3 + 20 * i, -19)
         for hud in huds:
             if only and hud.name not in only:
+                continue
+            if hud.name == 'runeblock_m5' and not state.get('buffs'):
                 continue
             if (hud.gui == (100, 0) and not state.get('track')) or (hud.gui == (50, 0) and not state.get('compass')):
                 continue   # nothing to place / evaluate for the tracker when it is off
@@ -345,7 +366,7 @@ def main():
     gw, gh = W // G, H // G
     sets = {'m1': ['full', 'fight', 'nearly'], 'm2': ['ready', 'cooldown', 'nomana', 'ett', 'empty', 'lowhp'],
             'm3': ['track_fresh', 'track_contract', 'track_done', 'track_side'],
-            'm4': ['compass_ahead', 'compass_right', 'compass_behind', 'compass_here']}
+            'm4': ['compass_ahead', 'compass_right', 'compass_behind', 'compass_here'], 'm5': ['buffs_1', 'buffs_4']}
     chosen = sum(sets.values(), []) if a.set == 'all' else sets[a.set]
     for tag in chosen:
         st = slot_state(STATES[tag], len(order), order)
@@ -357,6 +378,11 @@ def main():
         if pre == 'm3':
             crop = out.crop((W - 175 * G, 0, W, 75 * G))
             crop.convert('RGB').save(os.path.join(a.out, '%s_gui3_%s_topright.png' % (pre, tag)))
+        elif pre == 'm5':
+            crop = Image.new('RGB', (175 * G * 2 + 8, 95 * G))
+            crop.paste(out.crop((0, 0, 175 * G, 95 * G)).convert('RGB'), (0, 0))
+            crop.paste(out.crop((W - 175 * G, 0, W, 95 * G)).convert('RGB'), (175 * G + 8, 0))
+            crop.save(os.path.join(a.out, '%s_gui3_%s_corners.png' % (pre, tag)))
         elif pre == 'm4':
             crop = out.crop((W // 2 - 110 * G, 0, W // 2 + 110 * G, 34 * G))
             crop.convert('RGB').save(os.path.join(a.out, '%s_gui3_%s_top.png' % (pre, tag)))
@@ -413,6 +439,17 @@ STATES = {
                            compass={'heading': 90, 'marker': 178, 'dist': '35m'}),
     'compass_here': dict(hp=20, hpm=20, mp=40, mpm=40, lv=6, xp=12, xpn=104, slot=0, skills=[{'sid': s} for s in ADVENTURER] + [None],
                          compass={'heading': 200, 'marker': 0, 'dist': 'Here'}),
+    'buffs_1': dict(hp=20, hpm=20, mp=40, mpm=40, lv=3, xp=12, xpn=104, slot=0, skills=[{'sid': s} for s in ADVENTURER] + [None],
+                    track={'main': True, 'title': 'Warm Notes', 'lines': [('Talk to Pell', 1, 1)]},
+                    goal=['Next: Lv 5 — Your First', 'Dungeon (Mossgrave', 'Cellars)'],
+                    buffs={'g': [('effect/empowered', '2:41', 1)]}),
+    'buffs_4': dict(hp=20, hpm=20, mp=40, mpm=40, lv=8, xp=12, xpn=104, slot=0, skills=[{'sid': s} for s in ADVENTURER] + [None],
+                    track={'main': True, 'title': 'First Contract', 'lines': [
+                        ('Slay 5 monsters outside', 1, 1), ('the walls (2/5)', 1, 0), ("Load Hale's 3 supply", 1, 1), ('barrels', 1, 0)]},
+                    goal=['Next: Lv 10 — Unlock Your', 'Echo & The Road to Briar', 'Glen'],
+                    buffs={'g': [('effect/empowered', '2:41', 1), ('effect/speed', '1:12', 1), ('effect/resistance', '45s', 1),
+                                 ('effect/regeneration', '8s', 2), ('mana_shield', '6s', 2), ('effect/haste', '3s', 2)],
+                           'b': [('effect/poisoned', '12s', 1), ('effect/weakened', '4s', 2)]}),
     'track_side': dict(hp=20, hpm=20, mp=40, mpm=40, lv=6, xp=12, xpn=104, slot=0, skills=[{'sid': s} for s in ADVENTURER] + [None],
                        track={'main': False, 'title': "The Crown's Ledger", 'lines': [
                            ('Carry the sealed ledger', 1, 1)] + [(l, 1, 0) for l in ['to Trader Oswin']]}),

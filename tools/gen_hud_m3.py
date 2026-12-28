@@ -10,6 +10,7 @@ Data: ArcaneSouls 0.46.0 placeholders (QuestTrackerService.packTrack):
   %arcane_track_lines%        text lines used (0-4): two objective rows, each word-wrapped onto up to two lines
   %arcane_track_line_<1-4>%   one text line (the server wraps and cuts with vanilla font widths)
   %arcane_track_line_<1-4>_style%  0 unused, 1 open row, 2 done row (text colour)
+  %arcane_goal_<1-6>%, %arcane_goal_<1-6>_on%   the next big goal under the panel, on the rows the panel leaves free
   %arcane_track_line_<1-4>_box%    checkbox on a row's first line: 0 none, 1 open, 2 done
 
 How (BetterHud 1.14.1, same rules as M1/M2, see gen_hud_m1.py / gen_hud_m2.py):
@@ -47,6 +48,7 @@ P = 'rb_m3_'
 TITLE_MAIN, TITLE_SIDE = '#FACC44', '#7FD8E8'
 ROW_OPEN, ROW_DONE = '#E8E4DC', '#9A9488'
 LINES = 4          # text lines under the title (2 rows x 2 wrapped lines)
+GOAL, GOAL_SLOTS = '#F2D27A', 6   # 2026-12-29: the next big goal under the panel (ArcaneSouls 0.124.18 QuestTrackerService.GOAL_SLOTS)
 LINE_H = 10         # px between lines (layout.json row_y 25, 35)
 
 
@@ -120,6 +122,9 @@ def main():
         style = 'papi:arcane_track_line_%d_style' % r
         text('[papi:arcane_track_line_%d]' % r, tt['row_x'], row_y[r - 1], ROW_OPEN, m1.cond(style, '==', "'1'"))
         text('[papi:arcane_track_line_%d]' % r, tt['row_x'], row_y[r - 1], ROW_DONE, m1.cond(style, '==', "'2'"))
+    for r in range(1, GOAL_SLOTS + 1):   # fixed rows from the bottom of a one-line panel down; the server fills the ones that are free
+        text('[papi:arcane_goal_%d]' % r, pan['x'] + 4, pan['y'] + base_h + 3 + LINE_H * (r - 1), GOAL,
+             m1.cond('papi:arcane_goal_%d_on' % r, '==', "'true'"))
     el_texts = {str(i): t for i, t in enumerate(texts, 1)}
     lay = {'rb_m3': {'offset': 'left', 'conditions': GATE, 'images': el_images, 'texts': el_texts}}
     hud = {'runeblock_m3': {'layouts': {'1': {'name': 'rb_m3', 'gui': {'x': 100, 'y': 0}, 'pixel': {'x': 0, 'y': 0}}}}}

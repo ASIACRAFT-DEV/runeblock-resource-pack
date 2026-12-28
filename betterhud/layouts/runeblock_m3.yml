@@ -174,3 +174,87 @@ rb_m3:
           second: "'2'"
           operation: "=="
       outline: true
+    11:
+      name: "rb_font"
+      pattern: "[papi:arcane_goal_1]"
+      color: "#F2D27A"
+      align: "left"
+      scale: 0.5
+      x: -153
+      y: 41
+      conditions:
+        1:
+          first: "papi:arcane_goal_1_on"
+          second: "'true'"
+          operation: "=="
+      outline: true
+    12:
+      name: "rb_font"
+      pattern: "[papi:arcane_goal_2]"
+      color: "#F2D27A"
+      align: "left"
+      scale: 0.5
+      x: -153
+      y: 51
+      conditions:
+        1:
+          first: "papi:arcane_goal_2_on"
+          second: "'true'"
+          operation: "=="
+      outline: true
+    13:
+      name: "rb_font"
+      pattern: "[papi:arcane_goal_3]"
+      color: "#F2D27A"
+      align: "left"
+      scale: 0.5
+      x: -153
+      y: 61
+      conditions:
+        1:
+          first: "papi:arcane_goal_3_on"
+          second: "'true'"
+          operation: "=="
+      outline: true
+    14:
+      name: "rb_font"
+      pattern: "[papi:arcane_goal_4]"
+      color: "#F2D27A"
+      align: "left"
+      scale: 0.5
+      x: -153
+      y: 71
+      conditions:
+        1:
+          first: "papi:arcane_goal_4_on"
+          second: "'true'"
+          operation: "=="
+      outline: true
+    15:
+      name: "rb_font"
+      pattern: "[papi:arcane_goal_5]"
+      color: "#F2D27A"
+      align: "left"
+      scale: 0.5
+      x: -153
+      y: 81
+      conditions:
+        1:
+          first: "papi:arcane_goal_5_on"
+          second: "'true'"
+          operation: "=="
+      outline: true
+    16:
+      name: "rb_font"
+      pattern: "[papi:arcane_goal_6]"
+      color: "#F2D27A"
+      align: "left"
+      scale: 0.5
+      x: -153
+      y: 91
+      conditions:
+        1:
+          first: "papi:arcane_goal_6_on"
+          second: "'true'"
+          operation: "=="
+      outline: true
