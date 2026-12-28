@@ -55,7 +55,7 @@ i = new(4, 8); arrow(ImageDraw.Draw(i), 0, 0); glyph('arrow', 'arrow', tall(i, -
 # portraits added after v0.8.65 go LAST, so every older glyph keeps its code (an old plugin and a new pack still fit together)
 for k, fn in portraits_act2.ACT2.items(): FACE(k, fn)
 for k, fn in portraits_act3.ACT3.items(): FACE(k, fn)   # v0.8.67
-for k, fn in portraits_act4.ACT4.items(): FACE(k, fn)   # v0.8.68
+for k, fn in portraits_act4.ACT4.items(): FACE(k, fn)   # v0.8.69
 # letters: vanilla ASCII in 80 px tall cells, one font per text row
 A = Image.open(io.BytesIO(zipfile.ZipFile(jar).read('assets/minecraft/textures/font/ascii.png'))).convert('RGBA'); s = new(128, 480); adv = {' ': 4}; rows = []
 for r in range(6):
