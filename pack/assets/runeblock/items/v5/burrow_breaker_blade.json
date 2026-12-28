@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "runeblock:item/v5w/burrow_breaker_blade"
+  },
+  "hand_animation_on_swap": false
+}
