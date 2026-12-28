@@ -940,6 +940,78 @@
    "chars": [
     "\ue365"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/lodgekeeper_marta_sleet.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue366"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/wintersworn_scout.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue367"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/bjorn_ashkeld.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue368"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/elder_hrolla_frostbrand.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue369"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/quartermaster_venn_aldous.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue36a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/sylph_s_voice.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue36b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/the_frost_wyrm.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue36c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/the_winter_king_s_echo.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue36d"
+   ]
   }
  ]
 }
