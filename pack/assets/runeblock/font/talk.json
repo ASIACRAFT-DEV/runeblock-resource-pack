@@ -886,6 +886,60 @@
    "chars": [
     "\ue35f"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/captain_maddoc_rusk.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue360"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/nell_quayle.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue361"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/banner_clerk.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue362"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/archivist_corvin_thale.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue363"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/pip_dunmore.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue364"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/the_hollow_child.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue365"
+   ]
   }
  ]
 }
