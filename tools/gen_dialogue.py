@@ -5,7 +5,7 @@ top sits at y Y has ascent -65 - Y; ascent may not be larger than the height, wh
 import sys, io, json, os, zipfile
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools', 'dialogue_look'))
-import portraits
+import portraits, portraits_act2
 jar, assets, meta = sys.argv[1:4]; T = f'{assets}/runeblock/textures/dialogue'; os.makedirs(T + '/portrait', exist_ok=True)
 C = dict(fill='#f3e8d2', in_='#e2cfac', edge='#8a4f30', lit='#d99a5a', dark='#3a1f18', plate='#f8efdc', key='#b0632f', gold='#e8c063')
 def R(d, x, y, w, h, c): d.rectangle((x, y, x + w - 1, y + h - 1), fill=c)
@@ -33,7 +33,8 @@ glyph('panel_l', 'panel_l', tall(p.crop((0,0,155,74)), -154), -154); glyph('pane
 f = new(64, 72); d = ImageDraw.Draw(f); box(d, 0, 0, 64, 72); R(d, 3, 3, 58, 66, C['dark'])
 for a in ((1,1,1,1),(62,1,-1,1),(62,70,-1,-1),(1,70,1,-1)): corner(d, *a)
 glyph('frame', 'frame', tall(f, -166), -166)
-for k, fn in portraits.ALL.items(): glyph('face_' + k, 'portrait/' + k, tall(fn(), -162), -162)
+FACE = lambda k, fn: glyph('face_' + k, 'portrait/' + k, tall(fn(), -162), -162)
+for k, fn in portraits.ALL.items(): FACE(k, fn)
 # name plates (16 high, y -97), centred on the portrait (x -136)
 NAMES = [68, 84, 100, 120, 140, 160]
 for w in NAMES:
@@ -51,6 +52,8 @@ for w in WID:
 for k in range(4):
     y = -88 - ROW*k; i = new(11, 11); d = ImageDraw.Draw(i); R(d, 0, 0, 11, 11, C['key']); R(d, 1, 1, 9, 9, C['plate']); glyph(f'key_{k}', f'key_{k}', tall(i, y), y)
 i = new(4, 8); arrow(ImageDraw.Draw(i), 0, 0); glyph('arrow', 'arrow', tall(i, -86), -86)
+# portraits added after v0.8.65 go LAST, so every older glyph keeps its code (an old plugin and a new pack still fit together)
+for k, fn in portraits_act2.ACT2.items(): FACE(k, fn)
 # letters: vanilla ASCII in 80 px tall cells, one font per text row
 A = Image.open(io.BytesIO(zipfile.ZipFile(jar).read('assets/minecraft/textures/font/ascii.png'))).convert('RGBA'); s = new(128, 480); adv = {' ': 4}; rows = []
 for r in range(6):

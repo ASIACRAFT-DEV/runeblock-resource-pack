@@ -769,6 +769,69 @@
    "chars": [
     "\ue352"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/elder_wren.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue353"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/tobias_oake.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue354"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/edda_pike.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue355"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/dray.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue356"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/foreman_garrick.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue357"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/hale.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue358"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/ansel_s_hollow.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue359"
+   ]
   }
  ]
 }
