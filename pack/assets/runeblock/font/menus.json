@@ -4,6 +4,13 @@
    "type": "space",
    "advances": {
     "\uf800": -36,
+    "\uf810": 1,
+    "\uf811": 2,
+    "\uf812": 4,
+    "\uf813": 8,
+    "\uf814": 16,
+    "\uf815": 32,
+    "\uf816": 64,
     "\ue200": -187,
     "\ue201": -187,
     "\ue202": -187,
@@ -13,7 +20,13 @@
     "\ue206": -194,
     "\ue207": -194,
     "\ue208": -194,
-    "\ue209": -194
+    "\ue209": -194,
+    "\ue20a": -193,
+    "\ue20b": -193,
+    "\ue20c": -194,
+    "\ue20d": -191,
+    "\ue20e": -197,
+    "\ue20f": -197
    }
   },
   {
@@ -104,6 +117,60 @@
    "height": 214,
    "chars": [
     "\ue109"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/mail.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue10a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/mail_plain.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue10b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/trade.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue10c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/dailies_5.png",
+   "ascent": 37,
+   "height": 232,
+   "chars": [
+    "\ue10d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/pets.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue10e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/pets_plain.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue10f"
    ]
   }
  ]
