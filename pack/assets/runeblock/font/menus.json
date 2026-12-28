@@ -1,0 +1,110 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\uf800": -36,
+    "\ue200": -187,
+    "\ue201": -187,
+    "\ue202": -187,
+    "\ue203": -195,
+    "\ue204": -195,
+    "\ue205": -195,
+    "\ue206": -194,
+    "\ue207": -194,
+    "\ue208": -194,
+    "\ue209": -194
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/blacksmith.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/blacksmith_plain.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/blacksmith_2.png",
+   "ascent": 37,
+   "height": 178,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/stable.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/stable_plain.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/stable_4.png",
+   "ascent": 37,
+   "height": 214,
+   "chars": [
+    "\ue105"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/market.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/market_plain.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/market_3.png",
+   "ascent": 37,
+   "height": 196,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/market_4.png",
+   "ascent": 37,
+   "height": 214,
+   "chars": [
+    "\ue109"
+   ]
+  }
+ ]
+}
