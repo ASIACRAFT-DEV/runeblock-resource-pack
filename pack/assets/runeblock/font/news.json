@@ -1,0 +1,345 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue100": 1,
+    "\ue101": 2,
+    "\ue102": 4,
+    "\ue103": 8,
+    "\ue104": 16,
+    "\ue105": 32,
+    "\ue106": 64,
+    "\ue107": 128,
+    "\ue108": 256,
+    "\ue110": -1,
+    "\ue111": -2,
+    "\ue112": -4,
+    "\ue113": -8,
+    "\ue114": -16,
+    "\ue115": -32,
+    "\ue116": -64,
+    "\ue117": -128,
+    "\ue118": -256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/base.png",
+   "height": 47,
+   "ascent": 11,
+   "chars": [
+    "\ue200\ue201\ue202\ue203\ue204\ue205",
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\u0000\u0000\u0000\u0000\u0000\u0000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/base.png",
+   "height": 47,
+   "ascent": -36,
+   "chars": [
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\ue206\ue207\ue208\ue209\ue20a\ue20b",
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\u0000\u0000\u0000\u0000\u0000\u0000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/base.png",
+   "height": 47,
+   "ascent": -83,
+   "chars": [
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\ue20c\ue20d\ue20e\ue20f\ue210\ue211",
+    "\u0000\u0000\u0000\u0000\u0000\u0000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/base.png",
+   "height": 47,
+   "ascent": -130,
+   "chars": [
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\ue212\ue213\ue214\ue215\ue216\ue217"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_matriarch.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue218\ue219\ue21a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_heroes.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue21b\ue21c\ue21d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_azkharoth.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue21e\ue21f\ue220"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_story.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue221\ue222\ue223"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_lands.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue224\ue225\ue226"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_bosses.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue227\ue228\ue229"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_fight.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue22a\ue22b\ue22c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_party.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue22d\ue22e\ue22f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_dungeons.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue230\ue231\ue232"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_gear.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue233\ue234\ue235"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_mounts.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue236\ue237\ue238"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_gift.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue239\ue23a\ue23b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_menus.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue23c\ue23d\ue23e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/b_dragons.png",
+   "height": 84,
+   "ascent": 8,
+   "chars": [
+    "\ue23f\ue240\ue241"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/sel.png",
+   "height": 18,
+   "ascent": 8,
+   "chars": [
+    "\ue242\ue243"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/close.png",
+   "height": 13,
+   "ascent": 5,
+   "chars": [
+    "\ue244"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/chip.png",
+   "height": 13,
+   "ascent": 10,
+   "chars": [
+    "\ue245"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/tag.png",
+   "height": 13,
+   "ascent": 10,
+   "chars": [
+    "\ue246"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/new.png",
+   "height": 9,
+   "ascent": 7,
+   "chars": [
+    "\ue247"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/bullet.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue248"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/prev0.png",
+   "height": 11,
+   "ascent": 9,
+   "chars": [
+    "\ue249"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/prev1.png",
+   "height": 11,
+   "ascent": 9,
+   "chars": [
+    "\ue24a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/next0.png",
+   "height": 11,
+   "ascent": 9,
+   "chars": [
+    "\ue24b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/next1.png",
+   "height": 11,
+   "ascent": 9,
+   "chars": [
+    "\ue24c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/dot0.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue24d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/dot1.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue24e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/dot2.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue24f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/dot3.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue250"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/dot4.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue251"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/news/dot5.png",
+   "height": 6,
+   "ascent": 6,
+   "chars": [
+    "\ue252"
+   ]
+  }
+ ]
+}
