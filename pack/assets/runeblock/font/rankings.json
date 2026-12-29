@@ -1,0 +1,182 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue100": 1,
+    "\ue101": 2,
+    "\ue102": 4,
+    "\ue103": 8,
+    "\ue104": 16,
+    "\ue105": 32,
+    "\ue106": 64,
+    "\ue107": 128,
+    "\ue108": 256,
+    "\ue110": -1,
+    "\ue111": -2,
+    "\ue112": -4,
+    "\ue113": -8,
+    "\ue114": -16,
+    "\ue115": -32,
+    "\ue116": -64,
+    "\ue117": -128,
+    "\ue118": -256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/base.png",
+   "height": 85,
+   "ascent": 11,
+   "chars": [
+    "\ue200\ue201\ue202\ue203\ue204\ue205",
+    "\u0000\u0000\u0000\u0000\u0000\u0000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/base.png",
+   "height": 85,
+   "ascent": -74,
+   "chars": [
+    "\u0000\u0000\u0000\u0000\u0000\u0000",
+    "\ue206\ue207\ue208\ue209\ue20a\ue20b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_mage_1.png",
+   "height": 64,
+   "ascent": -23,
+   "chars": [
+    "\ue20c\ue20d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_mage_2.png",
+   "height": 64,
+   "ascent": -33,
+   "chars": [
+    "\ue20e\ue20f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_rogue_1.png",
+   "height": 64,
+   "ascent": -23,
+   "chars": [
+    "\ue210\ue211"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_rogue_2.png",
+   "height": 64,
+   "ascent": -33,
+   "chars": [
+    "\ue212\ue213"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_warrior_1.png",
+   "height": 64,
+   "ascent": -23,
+   "chars": [
+    "\ue214\ue215"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_warrior_2.png",
+   "height": 64,
+   "ascent": -33,
+   "chars": [
+    "\ue216\ue217"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_archer_1.png",
+   "height": 64,
+   "ascent": -23,
+   "chars": [
+    "\ue218\ue219"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_archer_2.png",
+   "height": 64,
+   "ascent": -33,
+   "chars": [
+    "\ue21a\ue21b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_priest_1.png",
+   "height": 64,
+   "ascent": -23,
+   "chars": [
+    "\ue21c\ue21d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_priest_2.png",
+   "height": 64,
+   "ascent": -33,
+   "chars": [
+    "\ue21e\ue21f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_none_1.png",
+   "height": 64,
+   "ascent": -23,
+   "chars": [
+    "\ue220\ue221"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/p_none_2.png",
+   "height": 64,
+   "ascent": -33,
+   "chars": [
+    "\ue222\ue223"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/medal1.png",
+   "height": 23,
+   "ascent": -25,
+   "chars": [
+    "\ue224"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/medal2.png",
+   "height": 23,
+   "ascent": -35,
+   "chars": [
+    "\ue225"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:font/rankings/medal3.png",
+   "height": 23,
+   "ascent": -35,
+   "chars": [
+    "\ue226"
+   ]
+  }
+ ]
+}
