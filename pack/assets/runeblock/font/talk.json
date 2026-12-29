@@ -1012,6 +1012,60 @@
    "chars": [
     "\ue36d"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/kilnmaster_dorrik_vael.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue36e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/oriel_sear.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue36f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/madda_coalbright.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue370"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/almoner_ruvane_pryce.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue371"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/sable_orrin.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue372"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/gerda_ashlock.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue373"
+   ]
   }
  ]
 }
