@@ -30,7 +30,23 @@
     "\ue210": -197,
     "\ue211": -197,
     "\ue212": -194,
-    "\ue213": -195
+    "\ue213": -195,
+    "\ue214": -197,
+    "\ue215": -197,
+    "\ue216": -197,
+    "\ue217": -197,
+    "\ue218": -197,
+    "\ue219": -197,
+    "\ue21a": -197,
+    "\ue21b": -197,
+    "\ue21c": -197,
+    "\ue21d": -197,
+    "\ue21e": -197,
+    "\ue21f": -195,
+    "\ue220": -195,
+    "\ue221": -195,
+    "\ue222": -195,
+    "\ue223": -195
    }
   },
   {
@@ -211,6 +227,150 @@
    "height": 250,
    "chars": [
     "\ue113"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/bank_3.png",
+   "ascent": 37,
+   "height": 196,
+   "chars": [
+    "\ue114"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/bank_ask_3.png",
+   "ascent": 37,
+   "height": 196,
+   "chars": [
+    "\ue115"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/vault_1.png",
+   "ascent": 37,
+   "height": 160,
+   "chars": [
+    "\ue116"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/vault_2.png",
+   "ascent": 37,
+   "height": 178,
+   "chars": [
+    "\ue117"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/vault_3.png",
+   "ascent": 37,
+   "height": 196,
+   "chars": [
+    "\ue118"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/vault_4.png",
+   "ascent": 37,
+   "height": 214,
+   "chars": [
+    "\ue119"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/vault_5.png",
+   "ascent": 37,
+   "height": 232,
+   "chars": [
+    "\ue11a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/vault_6.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue11b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/temple.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue11c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/temple_3.png",
+   "ascent": 37,
+   "height": 196,
+   "chars": [
+    "\ue11d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/temple_4.png",
+   "ascent": 37,
+   "height": 214,
+   "chars": [
+    "\ue11e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/characters.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue11f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/characters_two.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue120"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/characters_three.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue121"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/characters_one.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue122"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:gui/menus/characters_delete.png",
+   "ascent": 37,
+   "height": 250,
+   "chars": [
+    "\ue123"
    ]
   }
  ]
