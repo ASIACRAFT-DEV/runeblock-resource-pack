@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "runeblock:skin_scarecrow"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "runeblock:skin_scarecrow"
+   }
+  ]
+ }
+}
