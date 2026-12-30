@@ -1066,6 +1066,42 @@
    "chars": [
     "\ue373"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/harbourmaster_orla_brine.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue374"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/keeper_anselm_tarn.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue375"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/ferryman_pomfret_vane.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue376"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "runeblock:dialogue/portrait/isolde.png",
+   "ascent": 87,
+   "height": 87,
+   "chars": [
+    "\ue377"
+   ]
   }
  ]
 }

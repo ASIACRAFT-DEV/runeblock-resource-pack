@@ -5,7 +5,7 @@ top sits at y Y has ascent -65 - Y; ascent may not be larger than the height, wh
 import sys, io, json, os, zipfile
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools', 'dialogue_look'))
-import portraits, portraits_act2, portraits_act3, portraits_act4, portraits_act5, portraits_act7
+import portraits, portraits_act2, portraits_act3, portraits_act4, portraits_act5, portraits_act6, portraits_act7
 jar, assets, meta = sys.argv[1:4]; T = f'{assets}/runeblock/textures/dialogue'; os.makedirs(T + '/portrait', exist_ok=True)
 C = dict(fill='#f3e8d2', in_='#e2cfac', edge='#8a4f30', lit='#d99a5a', dark='#3a1f18', plate='#f8efdc', key='#b0632f', gold='#e8c063')
 def R(d, x, y, w, h, c): d.rectangle((x, y, x + w - 1, y + h - 1), fill=c)
@@ -58,6 +58,8 @@ for k, fn in portraits_act3.ACT3.items(): FACE(k, fn)   # v0.8.67
 for k, fn in portraits_act4.ACT4.items(): FACE(k, fn)   # v0.8.69
 for k, fn in portraits_act5.ACT5.items(): FACE(k, fn)   # v0.8.70
 for k, fn in portraits_act7.ACT7.items(): FACE(k, fn)   # v0.8.76
+for k, fn in portraits_act6.ACT6.items(): FACE(k, fn)   # v0.8.79
+for k, same in portraits_act6.SAME6.items(): glyphs['face_' + k] = glyphs['face_' + same]
 # letters: vanilla ASCII in 80 px tall cells, one font per text row
 A = Image.open(io.BytesIO(zipfile.ZipFile(jar).read('assets/minecraft/textures/font/ascii.png'))).convert('RGBA'); s = new(128, 480); adv = {' ': 4}; rows = []
 for r in range(6):
